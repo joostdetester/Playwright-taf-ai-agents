@@ -1,0 +1,19 @@
+{
+  "suite": "e2e",
+  "total": 11,
+  "passed": 5,
+  "failed": 6,
+  "skipped": 0,
+  "failedTests": [
+    "user cannot log in with incorrect email and password",
+    "user completes the practice page flow",
+    "user places an order for two products",
+    "API returns the same books as the database for author \"Rahul Shetty\"",
+    "API returns the same books as the database for author \"John Doe\"",
+    "user logs in with an existing (persisted) account"
+  ],
+  "status": "FAILED",
+  "start": "2026-12-30T06:04:51.046Z",
+  "stop": "2026-12-30T06:06:14.329Z",
+  "durationMs": 83283
+}
